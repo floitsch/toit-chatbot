@@ -1,18 +1,19 @@
+sdk: ^2.0.0-alpha.190
 prefixes:
-  openai: toit-openai
+  openai: github.com/toitware/toit-openai-0
 packages:
-  pkg-http:
+  github.com/toitlang/pkg-http-2:
+    hash: 4ae82b7e95ac25267a6f4ddca6ecb8b1693dbdd2
     url: github.com/toitlang/pkg-http
-    version: 2.1.0
-    hash: 54cb9c5e06d53da3d5608ea7454b9113de079c15
-  toit-cert-roots:
+    version: 2.16.0
+  github.com/toitware/toit-cert-roots-1:
+    hash: 19d495379cbf0094b96ccdf7b1d85ca41343d161
     url: github.com/toitware/toit-cert-roots
-    version: 1.4.0
-    hash: bf41ee60ebba65ba01bc9ba1aa6d697e4cc4a8c7
-  toit-openai:
-    url: github.com/toitware/toit-openai
-    version: 0.1.0
-    hash: a4fe0353b2491779f59263dd089e091c7dc9db8d
+    version: 1.12.0
+  github.com/toitware/toit-openai-0:
+    hash: 0c2cc8939ab987a6f311d75d18b621d5e1d19523
     prefixes:
-      certificate_roots: toit-cert-roots
-      http: pkg-http
+      certificate_roots: github.com/toitware/toit-cert-roots-1
+      http: github.com/toitlang/pkg-http-2
+    url: github.com/toitware/toit-openai
+    version: 0.2.2
